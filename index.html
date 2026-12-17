@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khola Gaan: free music player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Khola Gaan</h1>
+  <form id="search">
+    <input id="q" type="search" placeholder="Song, artist or genre" required>
+    <button>Search</button>
+  </form>
+  <div id="sources"></div>
+  <details>
+    <summary>API keys (Jamendo, Freesound)</summary>
+    <input id="jamendo" placeholder="Jamendo client ID">
+    <input id="freesound" placeholder="Freesound API token">
+    <button id="savekeys" type="button">Save keys</button>
+  </details>
+</header>
+<main>
+  <nav>
+    <button id="showResults">Results</button>
+    <button id="showList">My playlist</button>
+  </nav>
+  <p id="status">Search to find openly licensed music.</p>
+  <ul id="tracks"></ul>
+</main>
+<footer>
+  <div id="now">Nothing playing</div>
+  <button id="prev">Previous</button>
+  <button id="next">Next</button>
+  <audio id="audio" controls></audio>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
